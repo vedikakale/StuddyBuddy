@@ -1,0 +1,9 @@
+.fc {
+  font-family: 'Raleway', sans-serif;
+}
+
+.fc-event {
+  font-size: 0.9rem;
+  padding: 4px;
+  border-radius: 6px;
+}
